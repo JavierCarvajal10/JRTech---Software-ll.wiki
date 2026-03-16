@@ -1,6 +1,6 @@
 | Identificador | Nombre | Descripción |
 |---------------|--------|-------------|
-| [HU001](Listado HU/HU001)  | Registro de cliente | Como cliente quiero registrarme en la plataforma ingresando mis datos personales para poder realizar compras en el sistema. |
+| [HU001](Listado-HU/HU001)  | Registro de cliente | Como cliente quiero registrarme en la plataforma ingresando mis datos personales para poder realizar compras en el sistema. |
 | [HU002](HU002)  | Inicio de sesión cliente | Como cliente quiero iniciar sesión con mi correo y contraseña para acceder a mi cuenta y utilizar los servicios de la tienda. |
 | [HU003](HU003)  | Visualización de catálogo | Como cliente quiero visualizar el catálogo de productos tecnológicos disponibles para conocer los dispositivos que ofrece la tienda. |
 | [HU004](HU004)  | Consulta de producto | Como cliente quiero consultar la información detallada de un producto para conocer su precio, características y disponibilidad antes de comprarlo. |
