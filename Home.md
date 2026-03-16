@@ -15,4 +15,4 @@ Cliente: Sr. Jerónimo  (Administrador de JR-Tech)
 |Javier Carvajal| 2220242051 | Scrum Master / Backend y Diseño | Coordinación del equipo,gestión del proyecto, desarrollo del backend y elaboración de mockups y prototipos del sistema. |
 | Juan Liberato| 2220251080 | Desarrollador Frontend | Desarrollo de la interfaz del sistema, implementación del catálogo y apoyo en la elaboración de mockups y diseño visual de la aplicación. |
 | Julio Luna| 2220231003 | Analista de requerimientos y QA / pruebas | Análisis de requisitos del sistema, elaboración de documentación y realización de pruebas del sistema. |
-| Anthony Vanegas| | Desarrollador Backend | Desarrollo del backend del sistema e integración con la base de datos. |
+| Anthony Vanegas| 2220251055 | Desarrollador Backend | Desarrollo del backend del sistema e integración con la base de datos. |
