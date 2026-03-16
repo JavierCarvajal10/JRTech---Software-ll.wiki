@@ -1,9 +1,11 @@
 
-# BIENVENIDO AL E-COMMERCE DE JR-TECH 
+#  E-COMMERCE JR-TECH 
 
 ## Contexto
 
 El presente proyecto consiste en el desarrollo de una plataforma web para la tienda JR-Tech, orientada a la visualización y gestión de productos tecnológicos. La aplicación permitirá a los usuarios registrarse, iniciar sesión y consultar un catálogo de dispositivos disponibles con información como precio, características y disponibilidad. Los clientes podrán seleccionar los productos que desean adquirir y confirmar una solicitud de compra dentro del sistema. Posteriormente, la plataforma generará un mensaje automático y redirigirá al usuario a una conversación de WhatsApp con el administrador para continuar con el proceso de pago y entrega. De esta manera, el sistema busca mejorar la organización de los pedidos y facilitar la comunicación> > El presente proyecto consiste en el desarrollo de una plataforma web para la tienda JR-Tech, orientada a la visualización y gestión de productos tecnológicos. La aplicación permitirá a los usuarios registrarse, iniciar sesión y consultar un catálogo de dispositivos disponibles con información como precio, características y disponibilidad. Los clientes podrán seleccionar los productos que desean adquirir y confirmar una solicitud de compra dentro del sistema. Posteriormente, la plataforma generará un mensaje automático y redirigirá al usuario a una conversación de WhatsApp con el administrador para continuar con el proceso de pago y entrega. De esta manera, el sistema busca mejorar la organización de los pedidos y facilitar la comunicación entre clientes y la tienda.
+***
+
 
 Sistema de gestión de un E-commerce Tecnológico - “JR-Tech”
 Cliente: Sr. Jerónimo  (Administrador de JR-Tech)
