@@ -1,5 +1,3 @@
-# Listado de Historias de Usuario
-
 | Identificador | Nombre | Descripción |
 |---------------|--------|-------------|
 | [HU001](HU001)  | Registro de cliente | Como cliente quiero registrarme en la plataforma ingresando mis datos personales para poder realizar compras en el sistema. |
