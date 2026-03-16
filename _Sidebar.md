@@ -7,6 +7,7 @@
 - [Diagrama Clases](Diagrama-Clases)
 - [Diagrama Secuencias](Diagrama-Secuencias)
 - [User Flow](User-Flow)
+- [Diagrama casos de uso](Casos-de-uso)
 
 ## Diseño
 
