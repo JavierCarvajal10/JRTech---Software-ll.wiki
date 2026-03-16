@@ -1,5 +1,5 @@
 ## Proyecto
-
+- [Inicio](Home)
 - [Listado de Historias](Listado-HU)
 
 ## Diagramas
