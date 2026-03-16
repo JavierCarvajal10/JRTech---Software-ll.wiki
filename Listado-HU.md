@@ -12,4 +12,4 @@
 | [HU010](HU010)  | Registro de productos | Como administrador quiero registrar nuevos productos en el catálogo para ofrecerlos a los clientes. |
 | [HU011](HU011)  | Gestión de productos | Como administrador quiero editar o eliminar productos del catálogo para mantener actualizada la información de la tienda. |
 | [HU012](HU012)  | Gestión de disponibilidad | Como administrador quiero gestionar la disponibilidad de los productos para controlar el inventario del catálogo. |
-| [HU013](HU013)  | Atención al cliente | Como administrador quiero recibir y responder las solicitudes de compra por WhatsApp para proporcionar al cliente la información de pago y entrega del producto. |
+| [HU013](#hU013)  | Atención al cliente | Como administrador quiero recibir y responder las solicitudes de compra por WhatsApp para proporcionar al cliente la información de pago y entrega del producto. |
