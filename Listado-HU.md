@@ -5,7 +5,7 @@
 | [HU003](#hu003) | Visualización de catálogo | Como cliente quiero visualizar el catálogo de productos tecnológicos disponibles para conocer los dispositivos que ofrece la tienda. |
 | [HU004](#hu004) | Consulta de producto | Como cliente quiero consultar la información detallada de un producto para conocer su precio, características y disponibilidad antes de comprarlo. |
 | [HU005](#hu005) | Carrito de compra | Como cliente quiero agregar productos al carrito de compra para seleccionar los dispositivos que deseo adquirir. |
-| [HU006](#hu006) | Confirmación de compra | Como cliente quiero confirmar la compra de los productos seleccionados para realizar la solicitud de compra. |
+| [HU006](Listado-HU/HU006) | Confirmación de compra | Como cliente quiero confirmar la compra de los productos seleccionados para realizar la solicitud de compra. |
 | [HU007](#hu007) | Envío de solicitud por WhatsApp | Como sistema quiero redirigir automáticamente al cliente a una conversación de WhatsApp con el administrador para enviar los datos del cliente y los productos seleccionados. |
 | [HU008](#hu008) | Solicitud de importación | Como cliente quiero solicitar la importación de un producto cuando no esté disponible para poder adquirirlo a través de la tienda. |
 | [HU009](#hu009) | Inicio de sesión administrador | Como administrador quiero iniciar sesión en la plataforma para acceder al panel de administración del sistema. |
