@@ -9,7 +9,7 @@ Cliente: Sr. Jerónimo  (Administrador de JR-Tech)
 
 ## Grupo de trabajo
 
-| MIEMBRO | CÓDIGO | ROL | TAREAS |
+| Miembro | Código | Rol | Tareas |
 |--------|--------|--------|--------|
 | Karla Lautero|2220232037 | Desarrollador Frontend | Desarrollo de la interfaz de usuario, implementación de componentes visuales y apoyo en la elaboración de mockups del sistema. |
 |Javier Carvajal| 2220242051 | Scrum Master / Backend y Diseño | Coordinación del equipo,gestión del proyecto, desarrollo del backend y elaboración de mockups y prototipos del sistema. |
