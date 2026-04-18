@@ -8,6 +8,7 @@
 - [Diagrama Secuencias](Diagrama-Secuencias)
 - [User Flow](User-Flow)
 - [Diagrama casos de uso](Casos-de-uso)
+- [Diagrama Entidad Relación](Diagrama-ERD)
 
 ## Diseño
 
